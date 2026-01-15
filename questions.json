@@ -1,0 +1,172 @@
+{
+  "heading": "SE6_Factors of an Expression & Simplifying Expressions",
+  "topics": [
+    {
+      "heading": "Factors of an Expression & Simplifying Expressions",
+      "questions": 
+      [
+  {
+    "questionNo": 1,
+    "question": "Is 7 a factor of 35a + 62?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "State whether the expression 55x + 22y has 11 as its factor?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Karim is buying pens and notebooks. Each pen costs $50, and each notebook costs $7. He buys d pens and 1 notebook. He wants to pay using $10 bills only. Can he do that?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the correct value for the blank so that 6 becomes a factor of the expression:<br> 18x + ___",
+    "options": [
+      { "text": "11" },
+      { "text": "14" },
+      { "text": "24" },
+      { "text": "10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "A student says the expression 72q + k can be written as 9(8q + 5). <br>What must k equal?",
+    "options": [
+      { "text": "35" },
+      { "text": "45" },
+      { "text": "72" },
+      { "text": "40" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A teacher says the expression 64n + s can be rewritten as 8(8n + 5).<br> What must be the value of s for this to be true?",
+    "options": [
+      { "text": "40" },
+      { "text": "30" },
+      { "text": "48" },
+      { "text": "55" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the correct value for the blank so that 9 becomes a factor of the expression:<br> 27k + __",
+    "options": [
+      { "text": "12" },
+      { "text": "18" },
+      { "text": "28" },
+      { "text": "35" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "What value can be placed in the blank so that 11 becomes a factor of the expression:<br> 33m + __",
+    "options": [
+      { "text": "A) 21n" },
+      { "text": "B) 11n" },
+      { "text": "C) 22n" },
+      { "text": "Both B and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "A student claims that the expression 52b + t can be written as 13(4b + q).<br> What could be the value of t so that the student’s claim is correct?",
+    "options": [
+      { "text": "15" },
+      { "text": "13q" },
+      { "text": "50" },
+      { "text": "28" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "A student says the expression 72a + p can be factored as 6(12a + r).<br> What could be the value of p to make the student's claim correct?",
+    "options": [
+      { "text": "14" },
+      { "text": "30" },
+      { "text": "32" },
+      { "text": "62" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Simplify: 2(x + 3) − 3(x − 2)",
+    "options": [
+      { "text": "−x + 6" },
+      { "text": "5x + 12" },
+      { "text": "−x + 12" },
+      { "text": "−x + 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Remove brackets and simplify: 3(2y − 5) − (4y − 6)",
+    "options": [
+      { "text": "−y − 9" },
+      { "text": "y − 11" },
+      { "text": "2y + 1" },
+      { "text": "2y − 9" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the constant term after simplifying the following expression?<br> 4(2p + 3) − 5(p + 1)",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "7" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Simplify: 6(z² − 2z − 3) − 4(z²)",
+    "options": [
+      { "text": "2z² − 12z − 18" },
+      { "text": "6z² − 2z − 18" },
+      { "text": "4z² − 10z − 18" },
+      { "text": "2z² − 12z + 18" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the constant term after simplifying the following expression?<br> 3(2m + 1) − 2(n + 1)",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "5" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
